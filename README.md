@@ -1,36 +1,90 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# 🎬 Next Movies
 
-## Getting Started
+A modern movie discovery web app built with **Next.js**, **Shadcn UI**, and **Tailwind CSS**, powered by **The Movie Database (TMDB) API**.  
+This project is a learning exercise from the book **_Rockstar Developer 2025_** by **Sayar Ei Maung**.
 
-First, run the development server:
+🌐 **Live Demo:** [next-movies-three-mu.vercel.app](https://next-movies-three-mu.vercel.app/)
+
+---
+
+## 🚀 Features
+
+- 🔥 **Trending & Popular Movies** — Browse movies currently popular or trending on TMDB.  
+- 🎭 **Genres** — Explore movies by genre for easier discovery.  
+- 🔍 **Search** — Quickly find movies by title using TMDB’s search API.  
+- 🎥 **Movie Details** — View movie overview, rating, release date, and cast list.  
+- ⭐ **Cast Profiles** — Click on any cast member to view their biography and personal information.  
+
+---
+
+## 🛠️ Tech Stack
+
+- **Framework:** [Next.js](https://nextjs.org/)  
+- **UI Components:** [Shadcn UI](https://ui.shadcn.com/)  
+- **Styling:** [Tailwind CSS](https://tailwindcss.com/)  
+- **API:** [The Movie Database (TMDB)](https://www.themoviedb.org/documentation/api)  
+- **Deployment:** [Vercel](https://vercel.com/)  
+
+---
+
+## 📖 Learning Context
+
+This project is built as part of the **Rockstar Developer 2025** learning journey by **Sayar Ei Maung**, focusing on mastering modern frontend tools, API integration, and clean UI design using **Next.js 14** and **App Router**.
+
+---
+
+## ⚙️ Getting Started
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/your-username/next-movies.git
+cd next-movies
+```
+
+### 2. Install Dependencies
+npm install
+
+### 3. Set Up Environment Variables
+
+Create a .env.local file in the root directory and add your TMDB API key:
+```bash
+TMDB_TOKEN=your_api_key_here
+```
+
+You can get your API key from themoviedb.org
+.
+
+---
+
+### 4. Run the Development Server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Then visit http://localhost:3000
+ in your browser.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+ ---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🧠 Learning Outcomes
 
-## Learn More
+API integration and dynamic routing in Next.js
 
-To learn more about Next.js, take a look at the following resources:
+State and data fetching with server components
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Styling and theming using Tailwind and Shadcn UI
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Working with external APIs and environment variables
 
-## Deploy on Vercel
+## 📸 Screenshot
+<img width="2560" height="3211" alt="image" src="https://github.com/user-attachments/assets/b8067757-7ac5-4207-aa46-64f36f53a058" />
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+
+📜 License
+
+This project is for educational purposes.
+Built with ❤️ by a learner following Rockstar Developer 2025.
