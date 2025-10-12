@@ -12,7 +12,7 @@ This project is a learning exercise from the book **_Rockstar Developer 2025_** 
 - 🔥 **Trending & Popular Movies** — Browse movies currently popular or trending on TMDB.  
 - 🎭 **Genres** — Explore movies by genre for easier discovery.  
 - 🔍 **Search** — Quickly find movies by title using TMDB’s search API.  
-- 🎥 **Movie Details** — View movie overview, rating, release date, and cast list.  
+- 🎥 **Movie Details** — View movie overview, release date, and cast list.  
 - ⭐ **Cast Profiles** — Click on any cast member to view their biography and personal information.  
 
 ---
