@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 const token = process.env.TMDB_TOKEN;
 
 async function fetchCasts(id) {
@@ -24,13 +26,13 @@ export default async function Persons({ movie }) {
                     <div
                       key={cast.id}
                       className="w-[180px] bg-gray-100 text-center flex flex-col justify-between">
-
-                        {cast.profile_path ? (
-                            <img src={profile + cast.profile_path} />
-                        ) : (
-                            <div></div>
-                        )}
-
+                        <Link href={`/person/${cast.id}`}>
+                            {cast.profile_path ? (
+                                <img src={profile + cast.profile_path} />
+                            ) : (
+                                <div></div>
+                            )}
+                        </Link>
                         <div className="p-2">
                             <div className="text-sm">{cast.name}</div>
                             <span className="text-sm text-gray-500">
